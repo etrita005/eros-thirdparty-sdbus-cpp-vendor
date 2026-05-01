@@ -1,0 +1,10 @@
+[requires]
+libsystemd/255.2
+
+[generators]
+CMakeDeps
+PkgConfigDeps
+CMakeToolchain
+
+[tool_requires]
+pkgconf/2.2.0

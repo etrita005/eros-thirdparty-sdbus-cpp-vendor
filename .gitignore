@@ -39,3 +39,29 @@
 
 # debug information files
 *.dwo
+
+# Bazel generated symlinks
+bazel-*
+
+# Bazel module lock
+MODULE.bazel.lock
+
+# Conan-generated files
+CMakePresets.json
+CMakeUserPresets.json
+ConanPresets.json
+conan_toolchain.cmake
+conanbuild.sh
+conanbuildenv-*.sh
+conanrun.sh
+conanrunenv-*.sh
+deactivate_conanbuild.sh
+deactivate_conanrun.sh
+conan_*.cmake
+conandeps_legacy.cmake
+cmakedeps_macros.cmake
+*.pc
+
+# CMake build directories
+build/
+cmake-build-*/

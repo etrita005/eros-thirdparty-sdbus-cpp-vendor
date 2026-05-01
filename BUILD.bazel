@@ -1,0 +1,12 @@
+load("@eros_forge//bazel:cmake_conan_forge.bzl", "cmake_conan_forge")
+
+cmake_conan_forge(
+    name = "sdbus_cpp",
+    conanfile = "conanfile.txt",
+    cmake_lists = "CMakeLists.txt",
+    srcs = [],
+    target_name = "sdbus-c++",
+    out_shared_libs = ["libsdbus-c++.so"],
+    out_headers = "include",
+    visibility = ["//visibility:public"],
+)
